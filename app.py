@@ -11,13 +11,16 @@ JOKES = [
     "What kind of tree fits in your hand? A palm tree.",
     "What gets wet while drying? A towel.",
     "Why can't a bicycle stand on its own? It's two tired.",
+    # New jokes for V2!
+    "Why did the math book look sad? It had too many problems.",
+    "I'm reading a book on anti-gravity. It's impossible to put down!",
 ]
 
 @app.route("/")
 def tell_a_joke():
     joke = random.choice(JOKES)
     hostname = socket.gethostname()
-    return f"{joke}\n(Served by: {hostname})\n"
+    return f"{joke}\n[V2] (Served by: {hostname})\n"
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8080)

@@ -5,7 +5,7 @@ metadata:
   name: joke-deployment
 spec:
   # This is our desired state: We want 1 copy (Pod) running.
-  replicas: 1
+  replicas: 3
   
   selector:
     matchLabels:
@@ -18,6 +18,6 @@ spec:
     spec:
       containers:
       - name: joke-container
-        image: joke-app:1.0
+        image: joke-app:2.0
         # This tells Kubernetes to use the local image we built.
         imagePullPolicy: IfNotPresent 
